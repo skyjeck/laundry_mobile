@@ -1,5 +1,7 @@
 class ApiConstants {
-  static const String baseUrl = 'http://192.168.1.54/freshclean/api';
+  static const String baseUrl =
+      'https://reuben-uranic-subaggregately.ngrok-free.dev/freshclean/api';
+  // static const String baseUrl = 'http://192.168.1.54/freshclean/api';
   static const String loginEndpoint = '$baseUrl/login-data.php';
   static const String signupEndpoint = '$baseUrl/signup-data.php';
   static const String dashboardEndpoint = '$baseUrl/get_user_dashboard.php';
